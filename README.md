@@ -29,7 +29,7 @@ A memr.io account with an active plan. Personal starts with a
 **Claude Code**
 
 ```
-/plugin marketplace add kyle-nahrgang/memr-io-plugin
+/plugin marketplace add memr-io/memr-io-plugin
 /plugin install memr-io@memr-io
 ```
 
