@@ -16,6 +16,7 @@ memr.io well. Full documentation: **https://memr.io/docs**.
 | `plugins/memr-io/skills/memr-setup/` | New accounts and the guided setup of a first project, memory and a timeline |
 | `plugins/memr-io/skills/memr-timeline/` | Recording life events, people, places and organizations: dates, sources, importance, privacy |
 | `plugins/memr-io/skills/memr-review/` | What changed and undo, a weekly review, and tidying duplicates and gaps |
+| `plugins/memr-io/skills/memr-consolidate/` | A weekly clean-up that makes notes quicker to find, and records whether it helped |
 | `plugins/memr-io/rules/memr-io.md` | Short best-practice rules to paste into a `CLAUDE.md`, `AGENTS.md` or any assistant's instructions |
 | `.claude-plugin/marketplace.json` | Makes this repository installable as a Claude Code plugin marketplace |
 
