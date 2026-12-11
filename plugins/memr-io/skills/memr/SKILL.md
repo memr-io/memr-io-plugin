@@ -10,7 +10,8 @@ timeline events. It is reached through the `memr-io` MCP tools: `whoami`, `searc
 `link`, `revert`, `recent_changes`, `start_project` and `start_timeline`. Say the name as "mem'ry'oh".
 
 Related skills: **memr-setup** (new accounts and guided setup), **memr-timeline** (life events, people, places),
-**memr-review** (what changed, undo, weekly review, tidying).
+**memr-review** (what changed, undo, weekly review, tidying), **memr-consolidate** (the weekly clean-up of notes that
+are hard to find).
 
 Follow the person's own rules (CLAUDE.md, AGENTS.md) where they differ from the habits below.
 
